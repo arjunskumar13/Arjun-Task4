@@ -1,0 +1,55 @@
+.footer{
+  background:#111;
+  color:#fff;
+  padding:40px 0;
+}
+
+.footer h5{
+  margin-bottom:15px;
+}
+
+.footer ul{
+  list-style:none;
+  padding:0;
+}
+
+.footer ul li{
+  margin-bottom:8px;
+}
+
+.footer ul li a{
+  color:#bbb;
+  text-decoration:none;
+}
+
+.footer ul li a:hover{
+  color:#fff;
+}
+
+.footer input{
+  width:100%;
+  padding:8px;
+  margin-bottom:10px;
+  border:none;
+  border-radius:4px;
+}
+
+.footer button{
+  background:#ff6a00;
+  color:#fff;
+  border:none;
+  padding:8px 15px;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.footer button:hover{
+  background:#e55b00;
+}
+
+.footer-bottom{
+  text-align:center;
+  margin-top:15px;
+  font-size:14px;
+  color:#bbb;
+}

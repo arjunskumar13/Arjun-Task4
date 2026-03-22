@@ -1,0 +1,14 @@
+.carousel-img{
+    height: 500px;
+    width:1000px;
+    
+    filter: brightness(85%);
+}
+
+.carousel-item img{
+    border-radius: 10px;
+}
+.carousel-img{
+    height: 100vh;
+    object-fit: cover;
+}
