@@ -1,22 +1,35 @@
 <div class="container mt-5">
-  <div class="card p-3">
-    <div class="row align-items-center">
+  <div class="card product-detail-card p-4">
+    <div class="row align-items-center g-4">
 
-      
-      <div class="col-md-6">
-        <img src="{{product.image}}" class="img-fluid rounded" alt="Product">
+      <!-- Image Section -->
+      <div class="col-md-6 text-center">
+        <div class="image-box">
+          <img src="{{product.image}}" class="img-fluid product-img" alt="Product">
+        </div>
       </div>
 
-      <div class="col-md-6 text-start">
-        <h3>{{product.title}}</h3>
-        <p>
-        {{product.description}}
+      <!-- Details Section -->
+      <div class="col-md-6">
+        <h2 class="product-title">{{product.name}}</h2>
+
+        <p class="product-desc">
+          {{product.details}}
         </p>
-        <h4 class="text-primary">rating:  {{product.price}} </h4>
-        <h4 class="text-primary">rating:  {{product.rating.rate}} </h4>
 
+        <!-- Price -->
+        <h3 class="price">₹ {{product.price}}</h3>
 
-        <button class="btn btn-outline-secondary mt-2">Buy Now</button>
+        <!-- Rating -->
+        <div class="rating">
+          ⭐ {{product.rating.rate}} / 5
+        </div>
+
+        <!-- Buttons -->
+        <div class="mt-4 d-flex gap-3">
+          <button class="btn buy-btn">Buy Now</button>
+          <button class="btn cart-btn">Add to Cart</button>
+        </div>
       </div>
 
     </div>

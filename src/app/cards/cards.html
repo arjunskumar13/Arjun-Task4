@@ -1,13 +1,28 @@
+<div class="card product-card h-100">
+  
+  <!-- Badge -->
 
-<div class="card h-100">
-  <img [src]="product?.image" class="card-img-top">
+  <div class="img-wrapper">
+    <img [src]="product?.image" class="card-img-top product-img">
+  </div>
 
   <div class="card-body d-flex flex-column">
-    <h5 class="card-title">{{product?.title}}</h5>
-    <p class="card-text">{{product?.description}}</p>
+    
+    <h5 class="card-title">{{product?.name}}</h5>
 
-    <button class="btn" [routerLink]="['/product',product.id]">view</button>
+    <p class="card-text flex-grow-1">
+      {{product?.details}}
+    </p>
+
+    <!-- Buttons -->
+    <div class="d-flex gap-2 mt-auto">
+      <button class="btn view-btn flex-fill"
+              [routerLink]="['/product', product.id]">
+        View
+      </button>
+
+      
+    </div>
+
   </div>
 </div>
-
-  

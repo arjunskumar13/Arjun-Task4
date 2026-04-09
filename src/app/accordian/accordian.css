@@ -1,0 +1,21 @@
+.accordion-item {
+  border: none;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.accordion-button {
+  font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+  background: linear-gradient(45deg, #000, #434343);
+  color: #fff;
+}
+
+.accordion-body {
+  font-size: 14px;
+  color: #555;
+}

@@ -17,8 +17,10 @@ export class Productdetails {
   
     ngOnInit(){
       this.id = this.route.snapshot.params['id'];
-      this.api.getproductsdetails(this.id).subscribe((data: any)=>{
+      this.api.getproducts().subscribe((data: any)=>{
       this.product = data;
+      this.product = this.product.find((c: any) => c.id == this.id);
+      console.log(this.product);
       this.cdr.detectChanges();
       })
 

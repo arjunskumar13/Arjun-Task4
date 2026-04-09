@@ -1,3 +1,98 @@
 .navbar-nav .nav-link{
     margin-left: 15px;
 }
+/* Navbar Background */
+.custom-navbar {
+  background: linear-gradient(45deg, #000, #2c2c2c);
+  padding: 12px 0;
+}
+
+/* Brand Logo */
+.brand-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff !important;
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+.nav-link {
+  color: #ddd !important;
+  margin-left: 15px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  color: #fff !important;
+}
+
+/* Underline Animation */
+.nav-link::after {
+  content: "";
+  width: 0;
+  height: 2px;
+  background: #00c6ff;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active Link */
+.nav-link.active {
+  color: #00c6ff !important;
+}
+/* Navbar */
+.custom-navbar {
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Logo */
+.brand-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #007bff !important;
+}
+
+/* Links */
+.nav-link {
+  color: #333 !important;
+  margin-left: 20px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover */
+.nav-link:hover {
+  color: #007bff !important;
+}
+
+/* Underline animation */
+.nav-link::after {
+  content: "";
+  width: 0;
+  height: 2px;
+  background: #007bff;
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Active */
+.nav-link.active {
+  color: #007bff !important;
+}
